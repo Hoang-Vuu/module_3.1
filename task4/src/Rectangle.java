@@ -8,5 +8,13 @@ public class Rectangle extends Shape {
         this.height = height;
     }
 
-public class Rectangle {
+    @Override
+    public double calculateArea() {
+        return width * height;
+    }
+
+    @Override
+    public String toString() {
+        return "Rectangle with width " + width + ", height " + height + " and color " + getColor();
+    }
 }
