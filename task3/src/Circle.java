@@ -5,5 +5,13 @@ public class Circle extends Shape {
         this.radius = radius;
     }
 
-public class Circle {
+    @Override
+    public double calculateArea() {
+        return Math.PI * radius * radius;
+    }
+
+    @Override
+    public String toString() {
+        return "Circle with radius " + radius;
+    }
 }
